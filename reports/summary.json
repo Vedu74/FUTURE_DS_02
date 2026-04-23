@@ -1,0 +1,18 @@
+{
+  "total_customers": 2600,
+  "churned_customers": 1239,
+  "active_customers": 1361,
+  "overall_churn_rate_pct": 47.7,
+  "avg_lifetime_churned_months": 5.24,
+  "avg_lifetime_active_months": 5.85,
+  "total_revenue": 638337.0,
+  "top_churn_reason": "Support Issues",
+  "top_churn_reason_pct": 66.6,
+  "highest_churn_plan": "Basic",
+  "highest_churn_plan_pct": 69.3,
+  "highest_churn_region": "Latin America",
+  "highest_churn_region_pct": 53.3,
+  "retention_3m_pct": 66.4,
+  "retention_6m_pct": 36.9,
+  "retention_12m_pct": 9.7
+}
